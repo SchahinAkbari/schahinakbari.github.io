@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Droplet Oscillations — Schahin Akbari</title>
-  <meta name="description" content="Research on droplet oscillations by Schahin Akbari." />
-  <link rel="stylesheet" href="css/styles.css" />
+  <title>Droplet Dynamics — Schahin Akbari</title>
+  <meta name="description" content="Research on droplet dynamics by Schahin Akbari: nonlinear shape oscillations and a new Julia solver for externally forced droplets." />
+  <link rel="stylesheet" href="css/styles.css?v=2" />
 </head>
 <body>
   <header class="site-header">
@@ -15,21 +15,101 @@
           <a class="nav-link" href="index.html">Home</a>
           <a class="nav-link" href="cv.html">CV</a>
           <a class="nav-link" href="helical.html">Helical Turbulence</a>
-          <a class="nav-link is-active" href="droplets.html">Droplet Oscillations</a>
+          <a class="nav-link is-active" href="droplets.html">Droplet Dynamics</a>
           <a class="nav-link" href="contact.html">Contact</a>
         </nav>  
     </div>
   </header>
 
   <main class="container page cv">
-    <h1 class="page-title">Droplet Oscillations</h1>
+    <h1 class="page-title">Droplet Dynamics</h1>
     <p class="lead">
-      My research on droplet dynamics focuses on non-linear shape oscillations of inviscid liquid droplets, 
-      including axisymmetric and non-axisymmetric modes and their non-linear mode coupling. 
-      I develop and apply high-fidelity numerical <a href="https://github.com/SchahinAkbari/Droplet_Shape_Oscillation" target="_blank" rel="noopener" class="cv-link"> methods</a> to capture large-amplitude deformations 
-      and modal interactions. These studies provide insight into excitation mechanisms, 
+      My research on droplet dynamics started with nonlinear shape oscillations of inviscid liquid droplets,
+      including axisymmetric and non-axisymmetric modes and their nonlinear mode coupling.
+      During my doctorate, I developed high-fidelity numerical <a href="https://github.com/SchahinAkbari/Droplet_Shape_Oscillation" target="_blank" rel="noopener" class="cv-link"> methods</a> to capture large-amplitude deformations
+      and modal interactions. These studies provide insight into excitation mechanisms,
       energy transfer between modes, and the role of discrete symmetries.
+      My current project extends this work to droplets under external pressure forcing,
+      including full 3D dynamics and compressible liquids.
     </p>
+
+    <!-- Ongoing project -->
+    <section class="cv-section">
+      <h2 class="cv-heading">Ongoing Project: Julia Droplet Solver</h2>
+
+      <div class="cv-list">
+        <div class="cv-item">
+          <div class="cv-date">Since Oct. 2026</div>
+          <div class="cv-body">
+            <p class="cv-desc">
+              A self-initiated, modular solver written in Julia for inviscid, irrotational droplet dynamics
+              under external pressure forcing. It builds on the methods of my doctoral research and extends
+              them to new physical regimes within a single code base.
+            </p>
+            <ul class="cv-bullets">
+              <li>
+                <strong>Model hierarchy:</strong> incompressible axisymmetric and full 3D shape oscillations,
+                compressible liquids (Tait equation of state) with internal pressure waves,
+                and droplets containing a gas cavity.
+              </li>
+              <li>
+                <strong>Forcing:</strong> free oscillations, harmonic pressure excitation
+                and short pressure pulses, including laterally offset loads in 3D.
+              </li>
+              <li>
+                <strong>Numerics:</strong> spherical-harmonic Ritz&ndash;Galerkin discretizations
+                and a fully implicit three-stage Radau IIA method (fifth order),
+                solved with Newton and Broyden iterations.
+              </li>
+              <li>
+                <strong>Software:</strong> configuration via input files, multithreading
+                and an extensive automated test suite. The code is available on request.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free droplet shape oscillations -->
+    <section class="cv-section">
+      <h2 class="cv-heading">Free Droplet Shape Oscillations</h2>
+
+      <div class="cv-list">
+        <div class="cv-item">
+          <div class="cv-date">May 2021 – Oct. 2026</div>
+          <div class="cv-body">
+            <p class="cv-desc">
+              The starting point of my droplet research, developed during my master's thesis and doctorate.
+              A self-developed high-fidelity solver in MATLAB and Maple simulates free, nonlinear shape oscillations
+              of inviscid liquid droplets with large-amplitude deformations.
+            </p>
+            <ul class="cv-bullets">
+              <li>
+                <strong>Physics:</strong> axisymmetric and non-axisymmetric shape oscillations,
+                nonlinear modal coupling and energy transfer between modes.
+              </li>
+              <li>
+                <strong>Numerics:</strong> spectral Galerkin method with BDF2 time integration.
+              </li>
+              <li>
+                <strong>Results:</strong> two papers in <em>Physical Review Fluids</em> (see below).
+              </li>
+              <li>
+                <strong>Code:</strong>
+                <a href="https://github.com/SchahinAkbari/Droplet_Shape_Oscillation" target="_blank" rel="noopener" class="cv-link">Droplet_Shape_Oscillation on GitHub</a>
+              </li>
+              <li>
+                <strong>Videos:</strong>
+                <a href="https://www.youtube.com/playlist?list=PLuUipZzAiqm1lcbsdBTUs5bKI2ltWpCkp" target="_blank" rel="noopener" class="cv-link">axisymmetric</a> and
+                <a href="https://www.youtube.com/playlist?list=PLRc3crPzwSxw" target="_blank" rel="noopener" class="cv-link">non-axisymmetric</a>
+                shape oscillations on YouTube
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- Publications -->
     <section class="cv-section">
@@ -46,7 +126,7 @@
                    <a href="https://www.fdy.tu-darmstadt.de/fdy/fdystaff/details_16067.de.jsp" target="_blank" rel="noopener" class="cv-link"> F. Kummer</a>,
                    <a href="https://www.fdy.tu-darmstadt.de/fdy/fdystaff/details_17472.de.jsp" target="_blank" rel="noopener" class="cv-link"> Y. Wang</a> and
                    <a href="https://www.fdy.tu-darmstadt.de/fdy/fdystaff/details_16448.de.jsp" target="_blank" rel="noopener" class="cv-link"> M. Oberlack</a>,
-                "Modal coupling of non-linear inviscid axisymmetric droplet shape oscillations," <em>Physical Review Fluids</em>, <a class="cv-link" href="https://doi.org/10.1103/5wrs-k8z4" target="_blank" rel="noopener"> (Full Paper)</a>
+                "Modal coupling of nonlinear inviscid axisymmetric droplet shape oscillations," <em>Physical Review Fluids</em>, <a class="cv-link" href="https://doi.org/10.1103/5wrs-k8z4" target="_blank" rel="noopener"> (Full Paper)</a>
               </li>
             </ul>
           </div>
@@ -61,7 +141,7 @@
               <a href="https://de.linkedin.com/in/mostafanoori1999" target="_blank" rel="noopener" class="cv-link"> M. Noori</a>,
               <a href="https://www.fdy.tu-darmstadt.de/fdy/fdystaff/details_17472.de.jsp" target="_blank" rel="noopener" class="cv-link"> Y. Wang</a>
               and <a href="https://www.fdy.tu-darmstadt.de/fdy/fdystaff/details_16448.de.jsp" target="_blank" rel="noopener" class="cv-link"> M. Oberlack</a>,
-              "Non-linear Mode Coupling and Excitation in Non-Axisymmetric Droplet Shape Oscillations,"
+              "Nonlinear Mode Coupling and Excitation in Non-Axisymmetric Droplet Shape Oscillations,"
               <em>Physical Review Fluids</em>, <a class="cv-link" href="https://doi.org/10.1103/6r6m-rt5q" target="_blank" rel="noopener"> (Full Paper)</a>
             </li>
           </ul>
@@ -158,6 +238,47 @@
               </ul>
             </div>
           </div>
+      </div>
+    </section>
+
+    <!-- Videos -->
+    <section class="cv-section" id="videos">
+      <h2 class="cv-heading">Videos</h2>
+      <p class="cv-desc">Selected simulations, sorted by the type of excitation.</p>
+
+      <div class="grid video-grid">
+        <div class="card">
+          <h3>Free Shape Oscillations</h3>
+          <span class="tag">Doctoral research</span><span class="tag">MATLAB</span>
+          <p class="muted">Large-amplitude axisymmetric and non-axisymmetric oscillations of initially deformed droplets and their nonlinear modal coupling.</p>
+          <a href="https://www.youtube.com/playlist?list=PLuUipZzAiqm1lcbsdBTUs5bKI2ltWpCkp" target="_blank" rel="noopener" class="cv-link">&#9654; Axisymmetric</a>
+          &nbsp;&nbsp;
+          <a href="https://www.youtube.com/playlist?list=PLRc3crPzwSxw" target="_blank" rel="noopener" class="cv-link">&#9654; Non-axisymmetric</a>
+        </div>
+
+        <div class="card">
+          <h3>External Pressure Pulse</h3>
+          <span class="tag">Ongoing project</span><span class="tag">Julia</span>
+          <p class="muted">Droplet response to a short, centered pressure pulse, from shape oscillations to internal pressure waves.</p>
+          <!-- TODO: replace with YouTube playlist URL -->
+          <span class="muted">Playlist coming soon</span>
+        </div>
+
+        <div class="card">
+          <h3>Lateral Laser Impulse</h3>
+          <span class="tag">Ongoing project</span><span class="tag">Julia, 3D</span>
+          <p class="muted">Fully three-dimensional dynamics after a laterally offset impulse, including centre-of-mass motion.</p>
+          <!-- TODO: replace with YouTube playlist URL -->
+          <span class="muted">Playlist coming soon</span>
+        </div>
+
+        <div class="card">
+          <h3>Droplets with a Gas Cavity</h3>
+          <span class="tag">Ongoing project</span><span class="tag">Julia, compressible</span>
+          <p class="muted">Compressible droplets with coupled motion of the inner and outer interface under pressure forcing.</p>
+          <!-- TODO: replace with YouTube playlist URL -->
+          <span class="muted">Playlist coming soon</span>
+        </div>
       </div>
     </section>
 

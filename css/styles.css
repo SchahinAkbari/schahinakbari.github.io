@@ -493,3 +493,10 @@ body{
     grid-template-columns: 1fr;
   }
 }
+
+/* Video categories on the droplet page */
+.video-grid{grid-template-columns: repeat(2, minmax(0, 1fr));}
+.video-grid .card p{margin:0.6rem 0 0.7rem; font-size:0.95rem}
+@media (max-width: 760px){
+  .video-grid{grid-template-columns: 1fr;}
+}
