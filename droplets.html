@@ -48,18 +48,18 @@
             </p>
             <ul class="cv-bullets">
               <li>
-                <strong>Hamiltonian foundation:</strong> all models derive from one action principle
-                (Luke's variational principle, <a href="https://doi.org/10.1017/S0022112067000412" target="_blank" rel="noopener" class="cv-link">J.&nbsp;C. Luke, <em>J. Fluid Mech.</em> 27, 395&ndash;397, 1967</a>). The discretized equations form a Hamiltonian system
-                that conserves energy by construction.
-              </li>
-              <li>
-                <strong>Model hierarchy:</strong> (i) incompressible axisymmetric and full 3D shape oscillations,
-                compressible liquids (Tait equation of state) with internal pressure waves,
-                and droplets containing a gas cavity.
+                <strong>Physics:</strong> (i) incompressible, fully three-dimensional droplets that move freely
+                under external pressure forcing, (ii) compressible droplets (Tait equation of state) with internal
+                pressure waves, and (iii) compressible droplets containing a gas cavity.
               </li>
               <li>
                 <strong>Forcing:</strong> free oscillations, harmonic pressure excitation
-                and short pressure pulses, including laterally offset loads in 3D.
+                and short pressure pulses, including laterally offset loads.
+              </li>
+              <li>
+                <strong>Method:</strong> all models derive from one action principle
+                (Luke's variational principle, <a href="https://doi.org/10.1017/S0022112067000412" target="_blank" rel="noopener" class="cv-link">J.&nbsp;C. Luke, <em>J. Fluid Mech.</em> 27, 395&ndash;397, 1967</a>). The discretized equations form a Hamiltonian system
+                that conserves energy by construction.
               </li>
               <li>
                 <strong>Numerics:</strong> spherical-harmonic Ritz&ndash;Galerkin discretizations
@@ -67,8 +67,11 @@
                 solved with Newton and Broyden iterations.
               </li>
               <li>
-                <strong>Software:</strong> configuration via input files, multithreading
+                <strong>Software:</strong> Julia, configuration via input files, multithreading
                 and an extensive automated test suite. The code is available on request.
+              </li>
+              <li>
+                <strong>Videos:</strong> <a href="#videos" class="cv-link">see below</a>
               </li>
             </ul>
           </div>
@@ -91,24 +94,24 @@
             </p>
             <ul class="cv-bullets">
               <li>
-                <strong>Physics:</strong> axisymmetric and non-axisymmetric shape oscillations,
-                nonlinear modal coupling and energy transfer between modes.
+                <strong>Physics:</strong> (i) axisymmetric and (ii) non-axisymmetric free shape oscillations
+                of large amplitude, with nonlinear modal coupling and energy transfer between modes.
+              </li>
+              <li>
+                <strong>Forcing:</strong> none; droplets are released from rest with an initial deformation.
               </li>
               <li>
                 <strong>Numerics:</strong> spectral Galerkin method with BDF2 time integration.
               </li>
               <li>
+                <strong>Software:</strong> MATLAB and Maple,
+                <a href="https://github.com/SchahinAkbari/Droplet_Shape_Oscillation" target="_blank" rel="noopener" class="cv-link">Droplet_Shape_Oscillation on GitHub</a>.
+              </li>
+              <li>
                 <strong>Results:</strong> two papers in <em>Physical Review Fluids</em> (see below).
               </li>
               <li>
-                <strong>Code:</strong>
-                <a href="https://github.com/SchahinAkbari/Droplet_Shape_Oscillation" target="_blank" rel="noopener" class="cv-link">Droplet_Shape_Oscillation on GitHub</a>
-              </li>
-              <li>
-                <strong>Videos:</strong>
-                <a href="https://www.youtube.com/playlist?list=PLuUipZzAiqm1lcbsdBTUs5bKI2ltWpCkp" target="_blank" rel="noopener" class="cv-link">axisymmetric</a> and
-                <a href="https://www.youtube.com/playlist?list=PLRc3crPzwSxw" target="_blank" rel="noopener" class="cv-link">non-axisymmetric</a>
-                shape oscillations on YouTube
+                <strong>Videos:</strong> <a href="#videos" class="cv-link">see below</a>
               </li>
             </ul>
           </div>
@@ -262,17 +265,17 @@
         </div>
 
         <div class="card">
-          <h3>External Pressure Pulse</h3>
-          <span class="tag">Ongoing project</span><span class="tag">Julia</span>
-          <p class="muted">Free oscillation of a droplet that already moves with an initial velocity, superposed with a short pressure pulse. The pulse alters both the shape oscillation and the trajectory of the centre of mass.</p>
+          <h3>External Pressure Pulses</h3>
+          <span class="tag">Ongoing project</span><span class="tag">Julia, 3D</span>
+          <p class="muted">Fully three-dimensional droplets under external pressure forcing that move freely in space, not tied to a fixed centre. The applied pressure changes both the shape oscillation and the trajectory of the centre of mass.</p>
           <!-- TODO: replace with YouTube playlist URL -->
           <span class="muted">Playlist coming soon</span>
         </div>
 
         <div class="card">
-          <h3>Lateral Laser Impulse</h3>
-          <span class="tag">Ongoing project</span><span class="tag">Julia, 3D</span>
-          <p class="muted">Response to a laterally offset impulse: the droplet deforms and translates in all three directions, exciting modes of every order.</p>
+          <h3>Compressible Droplet Dynamics</h3>
+          <span class="tag">Ongoing project</span><span class="tag">Julia, compressible</span>
+          <p class="muted">Compressible droplets (Tait equation of state) under external pressure forcing. The load launches internal pressure waves that travel through the liquid on the acoustic time scale, faster than the shape can respond.</p>
           <!-- TODO: replace with YouTube playlist URL -->
           <span class="muted">Playlist coming soon</span>
         </div>
@@ -280,7 +283,7 @@
         <div class="card">
           <h3>Droplets with a Gas Cavity</h3>
           <span class="tag">Ongoing project</span><span class="tag">Julia, compressible</span>
-          <p class="muted">Compressible droplets with a central gas bubble: both interfaces move under pressure forcing, and the gas is compressed adiabatically.</p>
+          <p class="muted">Compressible droplets containing a gas bubble under external pressure forcing. Pressure waves couple the outer surface and the cavity through the liquid shell, so both interfaces oscillate.</p>
           <!-- TODO: replace with YouTube playlist URL -->
           <span class="muted">Playlist coming soon</span>
         </div>
