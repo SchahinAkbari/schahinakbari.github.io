@@ -240,6 +240,15 @@ body{
   margin: 2rem 0;
 }
 
+/* Keep section titles below the sticky navigation when following a shortcut. */
+.cv-section[id]{scroll-margin-top:5.5rem;}
+@media (max-width: 720px){
+  .cv-section[id]{scroll-margin-top:9rem;}
+}
+@media (max-width: 400px){
+  .cv-section[id]{scroll-margin-top:15rem;}
+}
+
 .cv-heading{
   font-size: 1.7rem;
   margin: 0 0 1rem 0;
