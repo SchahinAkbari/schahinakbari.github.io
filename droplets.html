@@ -6,7 +6,8 @@
   <title>Droplet Dynamics and Shape Oscillations | Schahin Akbari</title>
   <meta name="description" content="Explore Schahin Akbari’s work on nonlinear droplet oscillations, coupling between modes and a Julia solver for droplets under external pressure." />
   <link rel="canonical" href="https://schahinakbari.github.io/droplets.html" />
-  <link rel="stylesheet" href="css/styles.css?v=3" />
+  <link rel="stylesheet" href="css/styles.css?v=4" />
+  <script src="navigation.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +36,7 @@
     </p>
 
     <!-- Ongoing project -->
-    <section class="cv-section">
+    <section class="cv-section" id="julia-solver">
       <h2 class="cv-heading">Ongoing Project: Julia Droplet Solver</h2>
 
       <div class="cv-list">
@@ -81,7 +82,7 @@
     </section>
 
     <!-- Free droplet shape oscillations -->
-    <section class="cv-section">
+    <section class="cv-section" id="shape-oscillations">
       <h2 class="cv-heading">Free Droplet Shape Oscillations</h2>
 
       <div class="cv-list">
@@ -175,7 +176,7 @@
     </section>
 
     <!-- Conferences and Talks -->
-    <section class="cv-section">
+    <section class="cv-section" id="conferences">
       <h2 class="cv-heading">Conferences and Talks</h2>
 
       <div class="cv-list">
@@ -269,7 +270,7 @@
       <p class="cv-desc">Selected simulations grouped by physical model.</p>
 
       <div class="grid video-grid">
-        <div class="card">
+        <div class="card" id="video-free">
           <h3>Free Shape Oscillations</h3>
           <span class="tag">Doctoral research</span><span class="tag">MATLAB</span>
           <p class="muted">Large-amplitude axisymmetric and non-axisymmetric oscillations of initially deformed droplets, with energy exchange between modes. Computed with my doctoral spectral Galerkin solver.</p>
@@ -278,7 +279,7 @@
           <a href="https://www.youtube.com/playlist?list=PLRc3crPzwSxw" target="_blank" rel="noopener" class="cv-link">Non-Axisymmetric Nonlinear Droplet Shape Oscillations</a>
         </div>
 
-        <div class="card">
+        <div class="card" id="video-incompressible">
           <h3>Incompressible Droplet Oscillations</h3>
           <span class="tag">Ongoing project</span><span class="tag">Julia</span>
           <p class="muted">Free shape oscillations and the response to external pressure pulses in incompressible droplets. The simulations include axisymmetric motion and full 3D deformation and translation under off-center loads.</p>
@@ -287,7 +288,7 @@
           </a>
         </div>
 
-        <div class="card">
+        <div class="card" id="video-compressible">
           <h3>Compressible Droplet Dynamics</h3>
           <span class="tag">Ongoing project</span><span class="tag">Julia</span>
           <p class="muted">Pressure waves and shape deformation in compressible droplets. Side-by-side views show the response of molten tin droplets to a short pressure pulse.</p>
@@ -296,7 +297,7 @@
           </a>
         </div>
 
-        <div class="card">
+        <div class="card" id="video-gas-cavity">
           <h3>Droplets with a Gas Cavity</h3>
           <span class="tag">Ongoing project</span><span class="tag">Julia</span>
           <p class="muted">Deformation of a gas bubble inside a compressible molten tin droplet under external pressure. A fixed zoom shows how the bubble changes shape while the full view shows the liquid pressure field.</p>
@@ -308,7 +309,7 @@
     </section>
 
     <!-- Collaborations -->
-    <section class="cv-section">
+    <section class="cv-section" id="collaborations">
       <h2 class="cv-heading">Collaborations</h2>
       <div class="cv-list">
         <div class="cv-item">
