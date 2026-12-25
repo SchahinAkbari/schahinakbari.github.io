@@ -62,7 +62,7 @@
                 and short pressure pulses, including laterally offset loads.
               </li>
               <li>
-                <strong>Method:</strong> all models derive from one action principle
+                <strong>Model:</strong> all three formulations derive from a single action principle
                 (Luke's variational principle, <a href="https://doi.org/10.1017/S0022112067000412" target="_blank" rel="noopener" class="cv-link">J.&nbsp;C. Luke, <em>J. Fluid Mech.</em> 27, 395&ndash;397, 1967</a>). The discretized equations form a Hamiltonian system
                 that conserves energy by construction.
               </li>
@@ -90,9 +90,10 @@
           <div class="cv-date">May 2021 – Oct. 2026</div>
           <div class="cv-body">
             <p class="cv-desc">
-              The starting point of my droplet research, developed during my master's thesis and doctorate.
-              A self-developed high-fidelity solver in MATLAB and Maple simulates free, nonlinear shape oscillations
-              of inviscid liquid droplets with large-amplitude deformations.
+              My research on droplet dynamics began with my master's thesis and continued throughout my doctorate.
+              Building on the work of <a href="https://doi.org/10.1063/5.0007341" target="_blank" rel="noopener" class="cv-link">Plümacher et al. (2020)</a>,
+              I developed a high-fidelity solver in MATLAB and Maple to simulate free, nonlinear shape
+              oscillations of inviscid liquid droplets at large amplitudes.
             </p>
             <ul class="cv-bullets">
               <li>
@@ -104,6 +105,10 @@
               </li>
               <li>
                 <strong>Forcing:</strong> none; droplets are released from rest with an initial deformation.
+              </li>
+              <li>
+                <strong>Model:</strong> the geometrically exact nonlinear theory of Plümacher et al. assumes
+                potential flow inside the droplet and accounts for surface tension at the moving interface.
               </li>
               <li>
                 <strong>Numerics:</strong> spectral Galerkin method with BDF2 time integration.
